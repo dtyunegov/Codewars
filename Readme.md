@@ -13,6 +13,6 @@
 [Irreducible Sum of Rationals](Irreducible%20Sum%20of%20Rationals.md)
 
 ### 5 Kuy
-[Beeramid](Beeramid.md)
+[Beeramid](Solution/5/Beeramid.md)
 [Scramblies](Scramblies.md)
 
